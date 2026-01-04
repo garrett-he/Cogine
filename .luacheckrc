@@ -6,6 +6,8 @@ globals = {
     "SlashCmdList",
     "Cogine_GetLastError",
     "Cogine_SetLastError",
+    "Cogine_GetConfig",
+    "Cogine_SetConfig",
     "Cogine_RegisterEvent",
     "Cogine_UnregisterEvent",
     "Cogine_RaiseEvent",
