@@ -1,0 +1,9 @@
+## Interface: 120107, 50504, 20506, 11509, 16001
+## Title: Cogine
+## Notes: A command and automation framework for World of Warcraft add-ons.
+## Author: Garrett HE <garrett.he@outlook.com>
+## X-License: MIT
+## Version: @project-version@
+## SavedVariablesPerCharacter: CogineConfig
+
+main.lua

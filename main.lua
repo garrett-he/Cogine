@@ -1,0 +1,4 @@
+-- Cogine add-on entry point.
+-- Loaded after lib/ core modules and etc/ built-in registrations.
+-- Later tasks initialize the command trigger listener, register the /cogine
+-- slash command and configure the default logger from saved settings here.

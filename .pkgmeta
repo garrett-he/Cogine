@@ -1,0 +1,15 @@
+package-as: Cogine
+enable-toc-creation: yes
+ignore:
+  - spec
+  - docs
+  - .busted
+  - .editorconfig
+  - .github
+  - .gitignore
+  - .luacheckrc
+  - justfile
+  - TASKS.md
+  - README.md
+  - README_zhCN.md
+  - AGENTS.md
