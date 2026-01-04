@@ -11,4 +11,5 @@ lib\config.lua
 lib\event.lua
 lib\logging.lua
 lib\expression.lua
+etc\events.lua
 main.lua

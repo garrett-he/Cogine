@@ -8,7 +8,7 @@ test:
 
 # Check the Lua sources with luacheck.
 lint:
-    luacheck lib main.lua spec
+    luacheck lib etc main.lua spec
 
 # Run the static analysis and the tests.
 check: lint test
