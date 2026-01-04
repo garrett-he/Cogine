@@ -6,4 +6,5 @@
 ## Version: @project-version@
 ## SavedVariablesPerCharacter: CogineConfig
 
+lib\error.lua
 main.lua

@@ -3,7 +3,9 @@ max_line_length = 120
 
 globals = {
     "CogineConfig",
-    "SlashCmdList"
+    "SlashCmdList",
+    "Cogine_GetLastError",
+    "Cogine_SetLastError"
 }
 
 read_globals = {
