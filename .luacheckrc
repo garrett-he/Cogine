@@ -5,7 +5,10 @@ globals = {
     "CogineConfig",
     "SlashCmdList",
     "Cogine_GetLastError",
-    "Cogine_SetLastError"
+    "Cogine_SetLastError",
+    "Cogine_RegisterEvent",
+    "Cogine_UnregisterEvent",
+    "Cogine_RaiseEvent"
 }
 
 read_globals = {

@@ -7,4 +7,5 @@
 ## SavedVariablesPerCharacter: CogineConfig
 
 lib\error.lua
+lib\event.lua
 main.lua
