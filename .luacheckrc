@@ -17,7 +17,8 @@ globals = {
     "Cogine_PrintError",
     "Cogine_PrintWarning",
     "Cogine_PrintInfo",
-    "Cogine_PrintDebug"
+    "Cogine_PrintDebug",
+    "_Cogine_Evaluate"
 }
 
 read_globals = {
