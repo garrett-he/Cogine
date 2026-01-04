@@ -8,4 +8,5 @@
 
 lib\error.lua
 lib\event.lua
+lib\logging.lua
 main.lua

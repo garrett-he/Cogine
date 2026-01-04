@@ -8,7 +8,14 @@ globals = {
     "Cogine_SetLastError",
     "Cogine_RegisterEvent",
     "Cogine_UnregisterEvent",
-    "Cogine_RaiseEvent"
+    "Cogine_RaiseEvent",
+    "Cogine_CreateLogger",
+    "Cogine_GetDefaultLogger",
+    "Cogine_SetDefaultLogger",
+    "Cogine_PrintError",
+    "Cogine_PrintWarning",
+    "Cogine_PrintInfo",
+    "Cogine_PrintDebug"
 }
 
 read_globals = {
