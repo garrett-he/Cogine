@@ -4,6 +4,7 @@
 ## Author: Garrett HE <garrett.he@outlook.com>
 ## X-License: MIT
 ## Version: @project-version@
+## IconTexture: Interface\AddOns\Cogine\images\icon.blp
 ## SavedVariablesPerCharacter: CogineConfig
 
 lib\error.lua
