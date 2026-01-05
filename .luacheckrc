@@ -18,7 +18,12 @@ globals = {
     "Cogine_PrintWarning",
     "Cogine_PrintInfo",
     "Cogine_PrintDebug",
-    "_Cogine_Evaluate"
+    "_Cogine_Evaluate",
+    "Cogine_RegisterCommand",
+    "Cogine_UnregisterCommand",
+    "Cogine_GetAllRegisteredCommands",
+    "Cogine_ExecuteString",
+    "_Cogine_InitTriggerListener"
 }
 
 read_globals = {
